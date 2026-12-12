@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Asistente de estudio: configuración</title>
+  <style>
+    body { font-family: "Segoe UI", sans-serif; max-width: 520px; margin: 48px auto; padding: 0 20px; color: #222; }
+    h1 { font-size: 22px; }
+    label { display: block; margin: 20px 0 6px; font-weight: 600; }
+    input { width: 100%; box-sizing: border-box; padding: 10px; font-size: 14px; border: 1px solid #999; border-radius: 4px; }
+    small { display: block; margin-top: 6px; color: #555; }
+    button { margin-top: 24px; padding: 10px 20px; font-size: 14px; background: #0067b8; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+    #estado { margin-top: 16px; min-height: 20px; }
+    #estado.error { color: #b00020; }
+    #estado.ok { color: #0a6b2d; }
+  </style>
+</head>
+<body>
+  <h1>Asistente de estudio</h1>
+  <form id="formulario">
+    <label for="apiKey">API key de Gemini</label>
+    <input id="apiKey" type="password" autocomplete="off" spellcheck="false">
+    <small>Se guarda solo en este navegador.</small>
+
+    <label for="pagina">Página donde debe ejecutarse</label>
+    <input id="pagina" type="text" placeholder="https://ejemplo.com/" spellcheck="false">
+    <small>El panel aparecerá en todo el sitio de esa dirección. Edge te pedirá permiso para acceder a él.</small>
+
+    <button type="submit">Guardar</button>
+  </form>
+  <div id="estado" role="status"></div>
+  <script src="opciones.js"></script>
+</body>
+</html>

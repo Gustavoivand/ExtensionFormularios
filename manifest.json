@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Mi Asistente de Estudio con Gemini",
+  "version": "2.3",
+  "description": "Panel de estudio con Gemini en la página que tú configures.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "background": { "service_worker": "fondo.js" },
+  "action": { "default_title": "Configurar asistente de estudio" },
+  "options_ui": { "page": "opciones.html", "open_in_tab": true }
+}
